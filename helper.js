@@ -1,2 +1,3 @@
 helper()
 refactor()
+featureA: log()
